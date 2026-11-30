@@ -618,10 +618,10 @@
 "ora": "18:00",
 "casa": "BASKET POMARANCE",
 "ospite": "CUS PISA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 44,
+"pt_ospite": 49,
 "campo": "PALESTRA, Via Gallerone 56045 POMARANCE(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008199",
@@ -683,10 +683,10 @@
 "ora": "20:00",
 "casa": "GMV BASKET",
 "ospite": "A.S.D.PERIGNANO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 97,
+"pt_ospite": 23,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008204",
@@ -738,7 +738,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra Via Pera, Via Pera 20 57100 LIVORNO(LI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008206",
