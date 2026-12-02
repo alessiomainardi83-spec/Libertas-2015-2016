@@ -621,7 +621,7 @@
 "pt_casa": 44,
 "pt_ospite": 49,
 "campo": "PALESTRA, Via Gallerone 56045 POMARANCE(PI)",
-"stato": "Risultato ufficioso"
+"stato": "Gara omologata con provvedimenti disciplinari"
 },
 {
 "gara": "008199",
@@ -673,7 +673,7 @@
 "pt_casa": 56,
 "pt_ospite": 59,
 "campo": "Palestra Alta Impianti їG. Sig, Via Betti snc 56140 PISA(PI)",
-"stato": "Risultato ufficioso"
+"stato": "Gara omologata con provvedimenti disciplinari"
 },
 {
 "gara": "008202",
@@ -686,7 +686,7 @@
 "pt_casa": 97,
 "pt_ospite": 23,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008204",
@@ -696,10 +696,10 @@
 "ora": "21:30",
 "casa": "POLISPORTIVA NICOLA CHIMENTI",
 "ospite": "DREAM BASKET PISA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 78,
+"pt_ospite": 61,
 "campo": "PALESTRA DE GUBERNATIS, Via Cecconi 40 57126 LIVORNO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008201",
@@ -777,7 +777,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Paladream Rosso, Via Gioacchino Belli 1 56123 PISA(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008210",
