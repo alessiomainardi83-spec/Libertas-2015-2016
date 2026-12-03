@@ -699,7 +699,7 @@
 "pt_casa": 78,
 "pt_ospite": 61,
 "campo": "PALESTRA DE GUBERNATIS, Via Cecconi 40 57126 LIVORNO(LI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008201",
@@ -891,10 +891,10 @@
 "ora": "21:15",
 "casa": "FORTEZZA BASKET",
 "ospite": "GIGA ENERGIA PHILOS LIVORNO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 70,
+"pt_ospite": 78,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008217",
