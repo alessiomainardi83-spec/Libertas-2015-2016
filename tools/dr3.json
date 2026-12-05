@@ -569,7 +569,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008195",
@@ -712,7 +712,7 @@
 "pt_casa": 64,
 "pt_ospite": 69,
 "campo": "Pal. Sport Vicopisano, Viale Diaz ang. P.za Ferrucci 56010 VICOPISANO(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008203",
@@ -735,10 +735,10 @@
 "ora": "21:15",
 "casa": "GIGA ENERGIA PHILOS LIVORNO",
 "ospite": "POLISPORTIVA NICOLA CHIMENTI",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 62,
+"pt_ospite": 67,
 "campo": "Palestra Via Pera, Via Pera 20 57100 LIVORNO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008206",

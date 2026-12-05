@@ -2282,10 +2282,10 @@
 "ora": "21:00",
 "casa": "BASKET DONORATICO",
 "ospite": "BCL LAB LUCCA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 82,
+"pt_ospite": 62,
 "campo": "Palestra Comunale Donoratico, Piazzale Europa 57024 CASTAGNETO CARDUCCI(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000524",
