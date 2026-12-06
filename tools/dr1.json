@@ -2295,10 +2295,10 @@
 "ora": "18:30",
 "casa": "LIBERTAS BASKET LUCCA",
 "ospite": "STUDIO ARCADIA VALDICORNIA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 71,
+"pt_ospite": 58,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000527",
@@ -2308,10 +2308,10 @@
 "ora": "21:15",
 "casa": "LUCCA SKY WALKERS",
 "ospite": "VALMEC SM SRL SEI ROSE",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 66,
+"pt_ospite": 83,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000522",
