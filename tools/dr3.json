@@ -751,7 +751,7 @@
 "pt_casa": 34,
 "pt_ospite": 64,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008208",
@@ -764,7 +764,7 @@
 "pt_casa": 43,
 "pt_ospite": 75,
 "campo": "Palestra Comunale Ciurli Carde, Via Antica Pontederese 56034 CASCIANA TERME LARI(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008205",
@@ -774,10 +774,10 @@
 "ora": "17:45",
 "casa": "DREAM BASKET PISA",
 "ospite": "VICOPISANO BASKET 2011",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 45,
+"pt_ospite": 59,
 "campo": "Paladream Rosso, Via Gioacchino Belli 1 56123 PISA(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008210",

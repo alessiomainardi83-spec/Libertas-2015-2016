@@ -2285,7 +2285,7 @@
 "pt_casa": 82,
 "pt_ospite": 62,
 "campo": "Palestra Comunale Donoratico, Piazzale Europa 57024 CASTAGNETO CARDUCCI(LI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000524",
@@ -2298,7 +2298,7 @@
 "pt_casa": 71,
 "pt_ospite": 58,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000527",
@@ -2311,7 +2311,7 @@
 "pt_casa": 66,
 "pt_ospite": 83,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000522",
@@ -2321,10 +2321,10 @@
 "ora": "18:30",
 "casa": "BASKET CALCINAIA",
 "ospite": "SHOEMAKERS BASKET MONSUMMANO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 64,
+"pt_ospite": 73,
 "campo": "PALAZZETTO DELLO SPORT, Via Santa Ubaldesca 56030 CALCINAIA(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000523",
@@ -2334,10 +2334,10 @@
 "ora": "18:00",
 "casa": "CUS PISA",
 "ospite": "VELA BASKET",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 73,
+"pt_ospite": 62,
 "campo": "PALAZZETTO DELLO SPORT, Piazzale Dello Sport 56122 PISA(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000525",
@@ -2347,10 +2347,10 @@
 "ora": "18:00",
 "casa": "CENTRO MINIBK CARRARA",
 "ospite": "CESTISTICA AUDACE PESCIA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 79,
+"pt_ospite": 68,
 "campo": "PALASPORT Avenza, Via Giovan Pietro 12 54033 CARRARA(MS)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000526",
@@ -2360,10 +2360,10 @@
 "ora": "18:00",
 "casa": "MONTEMURLO BASKET",
 "ospite": "JUVE PONTEDERA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 71,
+"pt_ospite": 84,
 "campo": "PALAZZETTO, Via Pantano 50045 MONTEMURLO(PO)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000529",
