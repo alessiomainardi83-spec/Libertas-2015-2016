@@ -608,7 +608,7 @@
 "pt_casa": 51,
 "pt_ospite": 63,
 "campo": "Pal. Sport Vicopisano, Viale Diaz ang. P.za Ferrucci 56010 VICOPISANO(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008194",
@@ -777,7 +777,7 @@
 "pt_casa": 45,
 "pt_ospite": 59,
 "campo": "Paladream Rosso, Via Gioacchino Belli 1 56123 PISA(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008210",
@@ -790,7 +790,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008211",

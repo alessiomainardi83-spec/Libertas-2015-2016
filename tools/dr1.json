@@ -2285,7 +2285,7 @@
 "pt_casa": 82,
 "pt_ospite": 62,
 "campo": "Palestra Comunale Donoratico, Piazzale Europa 57024 CASTAGNETO CARDUCCI(LI)",
-"stato": ""
+"stato": "Gara omologata con provvedimenti disciplinari"
 },
 {
 "gara": "000524",
@@ -2298,7 +2298,7 @@
 "pt_casa": 71,
 "pt_ospite": 58,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": ""
+"stato": "Gara omologata con provvedimenti disciplinari"
 },
 {
 "gara": "000527",
@@ -2324,7 +2324,7 @@
 "pt_casa": 64,
 "pt_ospite": 73,
 "campo": "PALAZZETTO DELLO SPORT, Via Santa Ubaldesca 56030 CALCINAIA(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000523",
@@ -2337,7 +2337,7 @@
 "pt_casa": 73,
 "pt_ospite": 62,
 "campo": "PALAZZETTO DELLO SPORT, Piazzale Dello Sport 56122 PISA(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000525",
@@ -2350,7 +2350,7 @@
 "pt_casa": 79,
 "pt_ospite": 68,
 "campo": "PALASPORT Avenza, Via Giovan Pietro 12 54033 CARRARA(MS)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000526",
@@ -2363,7 +2363,7 @@
 "pt_casa": 71,
 "pt_ospite": 84,
 "campo": "PALAZZETTO, Via Pantano 50045 MONTEMURLO(PO)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000529",
@@ -2376,7 +2376,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. G.Matteoli Bellaria, Viale Europa Snc 56025 PONTEDERA(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "000531",
@@ -2389,7 +2389,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palasport Venturina, Via Montale, 1 57021 CAMPIGLIA MARITTIMA(LI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "000532",
@@ -2402,7 +2402,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "000533",
@@ -2415,7 +2415,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palasport Pisc Com. Camaiore, dello Stadio, 1 55041 CAMAIORE(LU)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "000528",
