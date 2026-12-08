@@ -231,7 +231,7 @@ var TORNEO=[
 "|T|2026-12-06|14:15|BS|LI|6|18|MP|BBF Christmas Cup · girone (tempini 0-6)",
 "|T|2026-12-07|11:15|RN|LI|13|15|FQ|BBF Christmas Cup · quarti 1°-8° (tempini 3-3, canestri 31-32)",
 "|T|2026-12-07|16:30|LI|SF|13|15|FQ|BBF Christmas Cup · semifinale 1°-4° (tempini 3-3, persa di 4 sui canestri)",
-"|T|2026-12-08|10:30|LI|XX|||FQ|BBF Christmas Cup · finale 3°-4° posto"
+"|T|2026-12-08|10:00|LI|XX|||FQ|BBF Christmas Cup · finale 3°-4° posto"
 ];
 /* TORNEI (sezione Tornei). Per ora solo Aquilotti Big 2016; Esordienti 2015 da aggiungere quando arrivano. */
 var TORNEI_PROGRAMMA = [
@@ -243,7 +243,7 @@ var TORNEI_PROGRAMMA = [
    quarti:[["8:45","Union Basket Prato – Etruria Bk Project 16-8",false],["10:00","Collegno Basket – Laurenziana Bk Firenze",false],["11:15","Pino Basket Firenze – Libertas Livorno 13-15 (tempini 3-3, canestri 31-32)",true],["12:30","US Livorno Basket Amaranto – Scuola Basket Arezzo",false]],
    semi:[["16:30","Libertas Livorno – Union Basket Prato 13-15 (tempini 3-3, persa di 4 sui canestri)",true],["19:00","Vincente Collegno–Laurenziana – Scuola Basket Arezzo",false]],
    percorso:[["1ª","Palestra King","1°-8° posto"],["2ª","Palestra Buontalenti","9°-16° posto"],["3ª","Palestra Marco Polo","17°-24° posto"]],
-   finali:[["1°-2°","12:00","King"],["3°-4°","10:30","King"],["5°-6°","9:00","King"],["7°-8°","11:00","Buontalenti"],["9°-10°","9:45","Buontalenti"],["11°-12°","8:30","Buontalenti"],["13°-14°","11:00","Marco Polo"],["15°-16°","9:45","Marco Polo"],["17°-18°","8:30","Marco Polo"],["19°-20°","11:00","Ambrosoli"],["21°-22°","9:45","Ambrosoli"],["23°-24°","8:30","Ambrosoli"]]
+   finali:[["1°-2°","12:00","King"],["3°-4°","10:00","King"],["5°-6°","9:00","King"],["7°-8°","11:00","Buontalenti"],["9°-10°","9:45","Buontalenti"],["11°-12°","8:30","Buontalenti"],["13°-14°","11:00","Marco Polo"],["15°-16°","9:45","Marco Polo"],["17°-18°","8:30","Marco Polo"],["19°-20°","11:00","Ambrosoli"],["21°-22°","9:45","Ambrosoli"],["23°-24°","8:30","Ambrosoli"]]
   }},
  {nome:"Torneo di Natale · Memorial Paolo Calviani", periodo:"27-29 dicembre 2026", luogo:"Terranuova Bracciolini (AR)", info:"Programma 2026 non ancora pubblicato dagli organizzatori (l'ultima edizione è stata la 34ª, nel 2025)."}
 ];
@@ -326,7 +326,7 @@ function tbl(rows,head,libf){return '<div class="tablewrap"><table>'+(head?'<the
 function progCard(t){var g=t.prog;return '<div class="card tor"><div class="line"><span class="badge aq">'+esc(t.periodo)+'</span></div><b>'+esc(t.nome)+'</b><span class="note">'+esc(t.luogo)+'</span>'+
   '<h3>Girone Cometa 🌟 · domenica 6 dicembre · Palestra Marco Polo</h3>'+tbl(g.girone,null,function(r){return r[3]})+
   '<span class="note">Nel minibasket conta il numero di tempini vinti. La classifica del girone decide il percorso di lunedì e martedì.</span>'+
-  '<h3>Quarti e semifinali · lunedì 7 dicembre</h3><span class="note">Libertas prima nel Girone Cometa: quarti 1°-8° alle 11:15 alla Palestra King contro Pino Basket Firenze, primo del Girone Renna 🦌. Quarto vinto di un punto sul progressivo (32-31), semifinale persa di 4 punti sul progressivo dopo la rimonta da 0-3 a 3-3 nei tempini. Martedì 8/12 alle 10:30 alla King finale 3°-4° posto contro Scuola Basket Arezzo.</span>'+
+  '<h3>Quarti e semifinali · lunedì 7 dicembre</h3><span class="note">Libertas prima nel Girone Cometa: quarti 1°-8° alle 11:15 alla Palestra King contro Pino Basket Firenze, primo del Girone Renna 🦌. Quarto vinto di un punto sul progressivo (32-31), semifinale persa di 4 punti sul progressivo dopo la rimonta da 0-3 a 3-3 nei tempini. Martedì 8/12 alle 10:00 alla King finale 3°-4° posto contro Scuola Basket Arezzo.</span>'+
   '<h3>Quarti 1°-8° · Palestra King</h3>'+tbl(g.quarti.map(function(r){return [r[0],r[1],r[2]]}),null,function(r){return r[2]})+
   '<h3>Semifinali 1°-4° · Palestra King</h3>'+tbl(g.semi.map(function(r){return [r[0],r[1],r[2]]}),null,function(r){return r[2]})+
   '<span class="note">Finale 1°-2° martedì 8/12 alle 12:00 alla King.</span>'+
