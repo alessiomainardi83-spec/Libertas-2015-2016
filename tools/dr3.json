@@ -569,7 +569,7 @@
 "pt_casa": 55,
 "pt_ospite": 39,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008195",
@@ -722,10 +722,10 @@
 "ora": "20:30",
 "casa": "BASKET POMARANCE",
 "ospite": "GIGA ENERGIA PHILOS LIVORNO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 47,
+"pt_ospite": 74,
 "campo": "PALESTRA, Via Gallerone 56045 POMARANCE(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008207",
@@ -816,7 +816,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Sport Vicopisano, Viale Diaz ang. P.za Ferrucci 56010 VICOPISANO(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008212",
@@ -829,7 +829,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "PALESTRA DE GUBERNATIS, Via Cecconi 40 57126 LIVORNO(LI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008214",
