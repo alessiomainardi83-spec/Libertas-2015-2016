@@ -725,7 +725,7 @@
 "pt_casa": 47,
 "pt_ospite": 74,
 "campo": "PALESTRA, Via Gallerone 56045 POMARANCE(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008207",
@@ -855,7 +855,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008216",
@@ -907,7 +907,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra Comunale Ciurli Carde, Via Antica Pontederese 56034 CASCIANA TERME LARI(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008218",
