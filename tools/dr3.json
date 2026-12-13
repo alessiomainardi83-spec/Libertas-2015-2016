@@ -787,10 +787,10 @@
 "ora": "19:00",
 "casa": "FORTEZZA BASKET",
 "ospite": "CUS PISA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 72,
+"pt_ospite": 62,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008211",

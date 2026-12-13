@@ -2373,10 +2373,10 @@
 "ora": "18:15",
 "casa": "JUVE PONTEDERA",
 "ospite": "LUCCA SKY WALKERS",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 89,
+"pt_ospite": 54,
 "campo": "Pal. G.Matteoli Bellaria, Viale Europa Snc 56025 PONTEDERA(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000531",
@@ -2386,10 +2386,10 @@
 "ora": "21:15",
 "casa": "STUDIO ARCADIA VALDICORNIA",
 "ospite": "CENTRO MINIBK CARRARA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 64,
+"pt_ospite": 75,
 "campo": "Palasport Venturina, Via Montale, 1 57021 CAMPIGLIA MARITTIMA(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000532",
@@ -2399,10 +2399,10 @@
 "ora": "21:15",
 "casa": "BCL LAB LUCCA",
 "ospite": "LIBERTAS BASKET LUCCA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 67,
+"pt_ospite": 93,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000533",
@@ -2412,10 +2412,10 @@
 "ora": "18:15",
 "casa": "VELA BASKET",
 "ospite": "BASKET CALCINAIA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 58,
+"pt_ospite": 69,
 "campo": "Palasport Pisc Com. Camaiore, dello Stadio, 1 55041 CAMAIORE(LU)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000528",
