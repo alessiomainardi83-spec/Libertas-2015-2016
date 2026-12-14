@@ -2389,7 +2389,7 @@
 "pt_casa": 64,
 "pt_ospite": 75,
 "campo": "Palasport Venturina, Via Montale, 1 57021 CAMPIGLIA MARITTIMA(LI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000532",
@@ -2402,7 +2402,7 @@
 "pt_casa": 67,
 "pt_ospite": 93,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000533",
@@ -2425,10 +2425,10 @@
 "ora": "18:00",
 "casa": "VALMEC SM SRL SEI ROSE",
 "ospite": "CUS PISA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 81,
+"pt_ospite": 72,
 "campo": "TENSOSTRUTTURA ROSIGNANO, Via Borsellino 57013 ROSIGNANO MARITTIMO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000530",
@@ -2438,10 +2438,10 @@
 "ora": "18:15",
 "casa": "SHOEMAKERS BASKET MONSUMMANO",
 "ospite": "MONTEMURLO BASKET",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 87,
+"pt_ospite": 83,
 "campo": "Pal.to Sport, Piazza Sandro Pertini 5 51015 MONSUMMANO TERME(PT)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000534",
@@ -2451,10 +2451,10 @@
 "ora": "18:00",
 "casa": "CESTISTICA AUDACE PESCIA",
 "ospite": "FORTEZZA BASKET",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 100,
+"pt_ospite": 95,
 "campo": "Palazzetto Borrelli Pescia, Via Galilei 22 51017 PESCIA(PT)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000536",

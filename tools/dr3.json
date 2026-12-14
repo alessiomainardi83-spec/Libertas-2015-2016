@@ -800,10 +800,10 @@
 "ora": "20:00",
 "casa": "GMV BASKET",
 "ospite": "DREAM BASKET PISA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 89,
+"pt_ospite": 54,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008209",
@@ -842,7 +842,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra Via Pera, Via Pera 20 57100 LIVORNO(LI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008213",
