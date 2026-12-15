@@ -810,7 +810,7 @@
 "ar": 1,
 "giornata": 7,
 "data": "2026-12-15",
-"ora": "20:30",
+"ora": "21:00",
 "casa": "VICOPISANO BASKET 2011",
 "ospite": "GIGA ENERGIA PHILOS LIVORNO",
 "pt_casa": null,
@@ -855,7 +855,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008216",
@@ -868,7 +868,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "PALESTRA, Via Gallerone 56045 POMARANCE(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008215",
@@ -881,7 +881,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Paladream Rosso, Via Gioacchino Belli 1 56123 PISA(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008220",

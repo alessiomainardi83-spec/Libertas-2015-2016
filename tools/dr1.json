@@ -2376,7 +2376,7 @@
 "pt_casa": 89,
 "pt_ospite": 54,
 "campo": "Pal. G.Matteoli Bellaria, Viale Europa Snc 56025 PONTEDERA(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000531",
@@ -2415,7 +2415,7 @@
 "pt_casa": 58,
 "pt_ospite": 69,
 "campo": "Palasport Pisc Com. Camaiore, dello Stadio, 1 55041 CAMAIORE(LU)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000528",
@@ -2428,7 +2428,7 @@
 "pt_casa": 81,
 "pt_ospite": 72,
 "campo": "TENSOSTRUTTURA ROSIGNANO, Via Borsellino 57013 ROSIGNANO MARITTIMO(LI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000530",
@@ -2441,7 +2441,7 @@
 "pt_casa": 87,
 "pt_ospite": 83,
 "campo": "Pal.to Sport, Piazza Sandro Pertini 5 51015 MONSUMMANO TERME(PT)",
-"stato": "Risultato ufficioso"
+"stato": "Gara omologata con provvedimenti disciplinari"
 },
 {
 "gara": "000534",
@@ -2454,7 +2454,7 @@
 "pt_casa": 100,
 "pt_ospite": 95,
 "campo": "Palazzetto Borrelli Pescia, Via Galilei 22 51017 PESCIA(PT)",
-"stato": "Risultato ufficioso"
+"stato": "Gara omologata con provvedimenti disciplinari"
 },
 {
 "gara": "000536",
@@ -2467,7 +2467,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "000537",
@@ -2480,7 +2480,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "000539",
@@ -2493,7 +2493,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "000535",
