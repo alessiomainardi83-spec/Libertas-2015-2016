@@ -790,7 +790,7 @@
 "pt_casa": 72,
 "pt_ospite": 62,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008211",
@@ -803,7 +803,7 @@
 "pt_casa": 89,
 "pt_ospite": 54,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008209",
@@ -813,10 +813,10 @@
 "ora": "21:00",
 "casa": "VICOPISANO BASKET 2011",
 "ospite": "GIGA ENERGIA PHILOS LIVORNO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 67,
+"pt_ospite": 78,
 "campo": "Pal. Sport Vicopisano, Viale Diaz ang. P.za Ferrucci 56010 VICOPISANO(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008212",
@@ -826,10 +826,10 @@
 "ora": "21:30",
 "casa": "POLISPORTIVA NICOLA CHIMENTI",
 "ospite": "BASKET POMARANCE",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 72,
+"pt_ospite": 50,
 "campo": "PALESTRA DE GUBERNATIS, Via Cecconi 40 57126 LIVORNO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008214",
@@ -881,7 +881,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Paladream Rosso, Via Gioacchino Belli 1 56123 PISA(PI)",
-"stato": "Gara designata: la designazione non è ancora visibile"
+"stato": "Gara designata: la designazione è visibile"
 },
 {
 "gara": "008220",
