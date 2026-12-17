@@ -10,7 +10,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008223",
@@ -23,7 +23,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra Comunale Ciurli Carde, Via Antica Pontederese 56034 CASCIANA TERME LARI(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008224",
@@ -36,7 +36,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008221",
@@ -904,10 +904,10 @@
 "ora": "21:15",
 "casa": "A.S.D.PERIGNANO",
 "ospite": "DREAM BASKET PISA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 41,
+"pt_ospite": 71,
 "campo": "Palestra Comunale Ciurli Carde, Via Antica Pontederese 56034 CASCIANA TERME LARI(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008218",
