@@ -290,7 +290,7 @@
 "ar": 0,
 "giornata": 6,
 "data": "2027-02-09",
-"ora": "20:30",
+"ora": "21:00",
 "casa": "VICOPISANO BASKET 2011",
 "ospite": "DREAM BASKET PISA",
 "pt_casa": null,
@@ -816,7 +816,7 @@
 "pt_casa": 67,
 "pt_ospite": 78,
 "campo": "Pal. Sport Vicopisano, Viale Diaz ang. P.za Ferrucci 56010 VICOPISANO(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008212",
@@ -829,7 +829,7 @@
 "pt_casa": 72,
 "pt_ospite": 50,
 "campo": "PALESTRA DE GUBERNATIS, Via Cecconi 40 57126 LIVORNO(LI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008214",
@@ -907,7 +907,7 @@
 "pt_casa": 41,
 "pt_ospite": 71,
 "campo": "Palestra Comunale Ciurli Carde, Via Antica Pontederese 56034 CASCIANA TERME LARI(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "008218",
