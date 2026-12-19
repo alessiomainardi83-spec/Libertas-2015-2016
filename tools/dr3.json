@@ -49,7 +49,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008228",
@@ -839,10 +839,10 @@
 "ora": "21:15",
 "casa": "GIGA ENERGIA PHILOS LIVORNO",
 "ospite": "GMV BASKET",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 70,
+"pt_ospite": 56,
 "campo": "Palestra Via Pera, Via Pera 20 57100 LIVORNO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008213",
