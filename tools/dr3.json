@@ -852,10 +852,10 @@
 "ora": "20:30",
 "casa": "CUS PISA",
 "ospite": "A.S.D.PERIGNANO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 87,
+"pt_ospite": 32,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008216",
@@ -865,10 +865,10 @@
 "ora": "20:30",
 "casa": "BASKET POMARANCE",
 "ospite": "VICOPISANO BASKET 2011",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 62,
+"pt_ospite": 53,
 "campo": "PALESTRA, Via Gallerone 56045 POMARANCE(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008215",

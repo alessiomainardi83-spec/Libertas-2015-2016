@@ -2464,10 +2464,10 @@
 "ora": "21:15",
 "casa": "LIBERTAS BASKET LUCCA",
 "ospite": "SHOEMAKERS BASKET MONSUMMANO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 79,
+"pt_ospite": 54,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000537",
@@ -2477,10 +2477,10 @@
 "ora": "18:30",
 "casa": "FORTEZZA BASKET",
 "ospite": "BASKET DONORATICO",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 69,
+"pt_ospite": 61,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000539",
@@ -2490,10 +2490,10 @@
 "ora": "18:00",
 "casa": "CUS PISA",
 "ospite": "CESTISTICA AUDACE PESCIA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 70,
+"pt_ospite": 59,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000535",
@@ -2531,7 +2531,7 @@
 "ospite": "VALMEC SM SRL SEI ROSE",
 "pt_casa": null,
 "pt_ospite": null,
-"campo": "Palestra Istituto Martin Luthe, Via Bachelet - Fornacette 56030 CALCINAIA(PI)",
+"campo": "PALAZZETTO DELLO SPORT, Via Santa Ubaldesca 56030 CALCINAIA(PI)",
 "stato": "Gara designata: la designazione è visibile"
 },
 {
