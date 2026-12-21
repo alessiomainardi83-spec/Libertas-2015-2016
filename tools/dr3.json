@@ -878,10 +878,10 @@
 "ora": "16:30",
 "casa": "DREAM BASKET PISA",
 "ospite": "FORTEZZA BASKET",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 50,
+"pt_ospite": 84,
 "campo": "Paladream Rosso, Via Gioacchino Belli 1 56123 PISA(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "008220",

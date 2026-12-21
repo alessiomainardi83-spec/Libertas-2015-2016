@@ -2467,7 +2467,7 @@
 "pt_casa": 79,
 "pt_ospite": 54,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000537",
@@ -2480,7 +2480,7 @@
 "pt_casa": 69,
 "pt_ospite": 61,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000539",
@@ -2493,7 +2493,7 @@
 "pt_casa": 70,
 "pt_ospite": 59,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Risultato ufficioso"
+"stato": ""
 },
 {
 "gara": "000535",
@@ -2503,10 +2503,10 @@
 "ora": "18:00",
 "casa": "CENTRO MINIBK CARRARA",
 "ospite": "JUVE PONTEDERA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 61,
+"pt_ospite": 67,
 "campo": "PALASPORT Avenza, Via Giovan Pietro 12 54033 CARRARA(MS)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000538",
@@ -2516,10 +2516,10 @@
 "ora": "18:00",
 "casa": "LUCCA SKY WALKERS",
 "ospite": "VELA BASKET",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 74,
+"pt_ospite": 68,
 "campo": "PALATAGLIATE, VIA DELLE TAGLIATE SECONDA, 84 55100 LUCCA(LU)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000540",
@@ -2529,10 +2529,10 @@
 "ora": "18:30",
 "casa": "BASKET CALCINAIA",
 "ospite": "VALMEC SM SRL SEI ROSE",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 60,
+"pt_ospite": 65,
 "campo": "PALAZZETTO DELLO SPORT, Via Santa Ubaldesca 56030 CALCINAIA(PI)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000541",
@@ -2542,10 +2542,10 @@
 "ora": "18:00",
 "casa": "MONTEMURLO BASKET",
 "ospite": "STUDIO ARCADIA VALDICORNIA",
-"pt_casa": null,
-"pt_ospite": null,
+"pt_casa": 79,
+"pt_ospite": 70,
 "campo": "PALAZZETTO, Via Pantano 50045 MONTEMURLO(PO)",
-"stato": "Gara designata: la designazione è visibile"
+"stato": "Risultato ufficioso"
 },
 {
 "gara": "000542",
