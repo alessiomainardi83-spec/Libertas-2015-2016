@@ -114,7 +114,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra Alta Impianti їG. Sig, Via Betti snc 56140 PISA(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008229",
@@ -153,7 +153,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra 'G.D'Alesio'(Gemini), Via Oberdan Chiesa,66 57124 LIVORNO(LI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008236",
@@ -192,7 +192,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "PALESTRA DE GUBERNATIS, Via Cecconi 40 57126 LIVORNO(LI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008235",
@@ -218,7 +218,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra Via Pera, Via Pera 20 57100 LIVORNO(LI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008239",
@@ -933,6 +933,6 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Comunale, Via Sartori, 28 56010 SAN GIULIANO TERME(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 }
 ]
