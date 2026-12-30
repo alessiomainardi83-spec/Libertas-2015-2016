@@ -127,7 +127,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Palestra Comunale Ciurli Carde, Via Antica Pontederese 56034 CASCIANA TERME LARI(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008231",
@@ -920,7 +920,7 @@
 "pt_casa": null,
 "pt_ospite": null,
 "campo": "Pal. Sport Vicopisano, Viale Diaz ang. P.za Ferrucci 56010 VICOPISANO(PI)",
-"stato": "Gara non ancora designata"
+"stato": "Gara designata: la designazione non è ancora visibile"
 },
 {
 "gara": "008219",
